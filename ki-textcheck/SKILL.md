@@ -1,6 +1,6 @@
 ---
 name: ki-textcheck
-description: Prüft deutsche Texte auf typische KI-Schreibspuren — Floskeln, Marketing-Bullshit-Bingo, Über-Strukturierung, „nicht X, sondern Y"-Antithesen, Gedankenstrich-Tics, Übersetzungs-Artefakte — und schlägt pro Fund eine konkrete Umschreibung vor. Analysiert und empfiehlt nur; ändert den Text nie ungefragt. Nur für deutsche Texte.
+description: Prüft deutsche Texte auf typische KI-Schreibspuren — Floskeln, Marketing-Bullshit-Bingo, Über-Strukturierung, „nicht X, sondern Y"-Antithesen, Gedankenstrich-Tics, Übersetzungs-Artefakte — und schlägt pro Fund eine konkrete Umschreibung vor. Analysiert und empfiehlt nur; ändert nie ungefragt. Nur deutsche Texte. USE WHEN: Text auf KI prüfen, klingt nach KI, Floskeln checken, KI-Muster erkennen, KI-Spur, Check vor Veröffentlichung.
 ---
 
 # KI-Textcheck — KI-Spuren in deutschen Texten
@@ -90,12 +90,3 @@ Statt „vermeide X" immer einen fertigen Alternativ-Satz liefern. Bei 0 Funden 
 - Menschen schreiben ähnlich (LLMs lernten von ihnen) → False Positives sind real.
 - Texte von vor dem 30.11.2022 können kein ChatGPT sein.
 - Der Katalog ist praxis-/journalismus-basiert, keine peer-reviewte deutsche Korpus-Studie. Befunde immer als Indiz lesen, nie als Urteil.
-
-## Quellen
-
-- de.wikipedia.org/wiki/Wikipedia:Anzeichen_für_KI-generierte_Inhalte
-- t3n.de/news/ki-texte-erkennen-gedankenstrich-floskeln-struktur-1736947/
-- contentconsultants.de/ki-texte-erkennen-warum-man-texte-besser-selbst-schreibt/
-- the-decoder.de/reddit-community-sammelt-phrasen-und-signalwoerter-um-chatgpt-texte-zu-erkennen/
-- arXiv 2406.07016 (excess vocabulary in ChatGPT writing) · arXiv 2412.11385 (why ChatGPT „delves")
-- Für englische Texte: en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing

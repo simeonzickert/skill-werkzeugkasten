@@ -14,24 +14,13 @@ Ein Werkzeugkasten praktischer Skills für Claude. Deutsch-nativ, wo es zählt �
 
 ## So nutzt du einen Skill in Claude
 
-Jeder Skill ist eine `SKILL.md`. Der Teil **unter** dem Frontmatter (dem `--- … ---`-Block oben) ist die eigentliche Anweisung — den kopierst du. Drei Wege, von „sofort" bis „dauerhaft":
+Zwei Wege:
 
-### Weg A — Schnell, ohne Setup (jeder Claude-Plan, auch kostenlos)
-1. Neuen Chat in Claude öffnen.
-2. Den Anweisungs-Teil der `SKILL.md` kopieren und als erste Nachricht einfügen.
-3. Enter. Dann Text einfügen oder Datei anhängen und loslegen (z. B. „Prüf das mal auf KI-Spuren").
-   *Nachteil: Beim nächsten Chat erneut einfügen — am besten in einer Notiz griffbereit halten.*
+### Weg A — Als Skill hinzufügen (empfohlen)
+Den Skill-Ordner (`ki-textcheck/` samt `SKILL.md`) als Skill in Claude einbinden — in **Claude Code** den Ordner als Skill ablegen, in der **Claude-App** unter *Skills* hinzufügen (die genaue Stelle hängt von deiner App-Version ab). Das **Frontmatter bleibt dran**: `name` und vor allem `description` sind genau das, woran Claude erkennt, *wann* der Skill greifen soll. Danach feuert er automatisch, sobald es passt — z. B. „prüf den Text mal auf KI-Spuren".
 
-### Weg B — Dauerhaft als Projekt (Claude Pro / Max / Team)
-1. In Claude auf **Projekte** → **Neues Projekt**.
-2. Beim Projekt auf **Anweisungen / Instructions** und den Anweisungs-Teil dort einfügen.
-3. Speichern. Jeder Chat *innerhalb* des Projekts kann den Skill sofort nutzen — kein erneutes Einfügen.
-   *Ist das Feld zu klein: den Marker-Katalog stattdessen als Datei ins Projektwissen hochladen.*
-
-### Weg C — Als echter Skill (wenn deine Claude-Version „Skills" unterstützt)
-Den Skill-Ordner als Skill hinzufügen. Dann greift er automatisch, wenn er passt. Technischer als A/B — nur nehmen, wenn du das Skills-Feature ohnehin nutzt.
-
-> Kurz: **kein Pro-Abo → Weg A.** **Pro/Max und dauerhaft → Weg B.**
+### Weg B — Schnell einfügen (ohne Skill-Setup, zum Ausprobieren)
+Den Teil **unter** dem Frontmatter (alles ab `# KI-Textcheck …`) kopieren und als erste Nachricht in einen Chat einfügen. Hier feuert nichts automatisch — du gibst Claude die Anweisung direkt, sie gilt für diesen Chat. Das Frontmatter (`name`/`description`) brauchst du beim manuellen Einfügen nicht.
 
 ## Lizenz
 
