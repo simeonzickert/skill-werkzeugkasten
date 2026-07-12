@@ -9,6 +9,7 @@ Ein Werkzeugkasten praktischer Skills für Claude. Deutsch-nativ, wo es zählt �
 | Skill | Was er macht |
 |-------|--------------|
 | [**KI-Textcheck**](./ki-textcheck/) | Prüft deutsche Texte auf typische KI-Schreibspuren (Floskeln, Marketing-Bullshit-Bingo, „nicht X, sondern Y"-Antithesen, Übersetzungs-Artefakte) und schlägt konkrete Umschreibungen vor. Ändert nie ungefragt. |
+| [**KNAPP**](./knapp/) | Constraint-first-Problemlösung: findet die kleinstmögliche Lösung, die das Kernproblem trotzdem löst, und macht Begrenzungen (Budget, Zeit, Team) zum Vorteil. Mit Streichliste und konkretem nächsten Schritt. |
 
 *Mehr in Arbeit.*
 
